@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Royal Gold Travel</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h2 class="logo">👑 RoyalTravel</h2>
+  <nav>
+    <a href="#destinations">Destinations</a>
+    <a href="#deals">Luxury Deals</a>
+    <a href="#about">About</a>
+    <button id="themeToggle">🌙</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>EXPERIENCE<br><span>LUXURY TRAVEL</span></h1>
+    <p>Exclusive journeys crafted for premium explorers</p>
+
+    <div class="search">
+      <input id="searchInput" placeholder="Enter destination">
+      <button onclick="searchTrip()">Discover</button>
+    </div>
+  </div>
+
+  <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1200"
+       class="hero-img">
+</section>
+
+<!-- DESTINATIONS -->
+<section id="destinations">
+  <h2 class="section-title">Elite Destinations</h2>
+
+  <div class="grid">
+    <div class="card">
+      <span class="price">40% OFF</span>
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200">
+      <h3>Bali</h3>
+      <p>Private villas & golden sunsets</p>
+      <button onclick="openBooking('Bali')">Reserve</button>
+    </div>
+
+    <div class="card">
+      <span class="price">30% OFF</span>
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200">
+      <h3>Paris</h3>
+      <p>Romance wrapped in elegance</p>
+      <button onclick="openBooking('Paris')">Reserve</button>
+    </div>
+
+    <div class="card">
+      <span class="price">25% OFF</span>
+      <img src="https://images.unsplash.com/photo-1482192505345-5655af888cc4?auto=format&fit=crop&w=1200">
+      <h3>New York</h3>
+      <p>Luxury living never sleeps</p>
+      <button onclick="openBooking('New York')">Reserve</button>
+    </div>
+  </div>
+</section>
+
+<!-- DEALS -->
+<section id="deals" class="deals">
+  <h2>✨ Limited Royal Offers</h2>
+  <p>Hurry! Elite deals end soon</p>
+  <span id="timer"></span>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="section-title">Why RoyalTravel?</h2>
+  <div class="features">
+    <div>👑 VIP Experiences</div>
+    <div>🔐 Elite Security</div>
+    <div>✈ First-Class Comfort</div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+  <div class="modal-box">
+    <h3 id="modalTitle"></h3>
+    <input placeholder="Full Name">
+    <input placeholder="Email">
+    <button onclick="closeBooking()">Confirm Reservation</button>
+  </div>
+</div>
+
+<footer class="footer">
+  © 2025 RoyalTravel — Crafted for Luxury
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
